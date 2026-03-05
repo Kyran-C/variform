@@ -1,0 +1,2 @@
+#include "variform/registry.h"
+
